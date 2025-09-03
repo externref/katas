@@ -1,0 +1,13 @@
+{
+  "name": "@externref/katas",
+  "version": "1.0.1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": "https://github.com/externref/katas",
+  "author": "externref",
+  "license": "MIT",
+  "private": false,
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
