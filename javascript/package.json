@@ -1,6 +1,6 @@
 {
   "name": "@externref/katas",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "repository": "https://github.com/externref/katas",
@@ -8,6 +8,11 @@
   "license": "MIT",
   "private": false,
   "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@iarna/toml": "^2.2.5"
   }
 }
